@@ -1,0 +1,1 @@
+{"description":"The Worst Line an AI Could Say — a sentiment-analysis result misfiled as flirtation.","engines":{"node":">=22"},"license":"MIT","main":"main.ts","name":"makefun-worst-line-ai-v1","private":true,"type":"module","version":"1.0.0"}
